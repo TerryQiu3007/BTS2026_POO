@@ -1,5 +1,7 @@
 <?php
 
+namespace poo;
+
 class Animal {
 
     private string $name;

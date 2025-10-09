@@ -1,0 +1,15 @@
+{
+    "name": "qiute/bts2026_poo",
+    "autoload": {
+        "psr-4": {
+            "poo\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Qiute",
+            "email": "qiuterry3007@gmail.com"
+        }
+    ],
+    "require": {}
+}

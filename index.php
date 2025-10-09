@@ -1,9 +1,10 @@
 <?php
 
-include "Animal.php";
-//inclure la clsse Cat
-include "Cat.php";
-include "Dog.php";
+//include 
+require __DIR__ . '/vendor/autoload.php';
+
+use  poo\spa\Cat;
+use  poo\spa\Dog;
 
 //instancier l'objet la classe Cat
 $monPremierChat = new Cat("Garfield");
